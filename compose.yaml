@@ -1,0 +1,7 @@
+﻿services:
+  friendsmovielists:
+    image: friendsmovielists
+    build:
+      context: .
+      dockerfile: Dockerfile
+
